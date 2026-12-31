@@ -1,5 +1,5 @@
 // غيّر رقم الإصدار مع كل تعديل على ملفات التطبيق، وإلا بقيت النسخة القديمة عند الناس
-const VERSION = "haqibati-1";
+const VERSION = "haqibati-2";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"];
 
 // عند التثبيت: احفظ ملفات التطبيق كلها على الجهاز.
